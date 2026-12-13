@@ -6,6 +6,8 @@ A Conn3x circuit for the usual home and small-office split on an OPNsense firewa
 
 It works through the OPNsense API with the [browningluke/opnsense](https://registry.opentofu.org/providers/browningluke/opnsense) provider.
 
+**Experimental.** Tested on OPNsense 26.7, virtual, not hardware, through a community OpenTofu provider. See [Tested on](#tested-on), and try it on a lab device first.
+
 ## Usage
 
 ```hcl
@@ -36,7 +38,7 @@ provider "opnsense" {
 }
 
 module "vlans" {
-  source = "github.com/conn3xorg/circuit-opnsense-vlans?ref=v0.2.0"
+  source = "github.com/conn3xorg/circuit-opnsense-vlans?ref=v0.2.1"
 
   vlans = {
     trusted = {
